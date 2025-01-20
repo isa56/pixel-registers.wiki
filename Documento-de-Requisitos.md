@@ -47,12 +47,20 @@ Esta sub-seção deve:
 ## 2.1. Requisitos funcionais
 
 ### 2.1.1. [RF01] Incluir usuário
-**Prioridade:** [ ] Essencial.  [X] Importante.  [ ] Desejável
+**Prioridade:** [ ] Essencial.  [X] Importante.  [ ] Desejável.
+
 O sistema deve permitir incluir um novo usuário, armazenando suas informações de nome de usuário, e-mail e senha de forma segura.
 
+> Entradas e Pré-Condições: O ator deverá preencher os seguintes campos obrigatórios: e-mail, nome de usuário e senha.
+> Saídas e Pós-Condições: O ator estará cadastrado no sistema. Ele será redirecionado para a página de login.
+
 ### 2.1.2. [RF02] Autenticação de usuário
-**Prioridade:** [ ] Essencial.  [X] Importante.  [ ] Desejável
+**Prioridade:** [ ] Essencial.  [X] Importante.  [ ] Desejável.
+
 O sistema deve permitir que um usuário autentique sua conta e tenha acesso à sua coleção de jogos.
+
+> Entradas e Pré-Condições: O ator deverá preencher os seguintes campos obrigatórios: nome de usuário e senha.
+> Saídas e Pós-Condições: O ator estará logado e será redirecionado ao seu painel principal, com a lista de jogos que possui.
 
 ### 2.1.3. [RF03] 
 
