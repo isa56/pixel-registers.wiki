@@ -52,6 +52,7 @@ Esta sub-seção deve:
 O sistema deve permitir incluir um novo usuário, armazenando suas informações de nome de usuário, e-mail e senha de forma segura.
 
 > Entradas e Pré-Condições: O ator deverá preencher os seguintes campos obrigatórios: e-mail, nome de usuário e senha.
+
 > Saídas e Pós-Condições: O ator estará cadastrado no sistema. Ele será redirecionado para a página de login.
 
 ### 2.1.2. [RF02] Autenticação de usuário
@@ -60,9 +61,44 @@ O sistema deve permitir incluir um novo usuário, armazenando suas informações
 O sistema deve permitir que um usuário autentique sua conta e tenha acesso à sua coleção de jogos.
 
 > Entradas e Pré-Condições: O ator deverá preencher os seguintes campos obrigatórios: nome de usuário e senha.
+
 > Saídas e Pós-Condições: O ator estará logado e será redirecionado ao seu painel principal, com a lista de jogos que possui.
 
-### 2.1.3. [RF03] 
+### 2.1.3. [RF03] Incluir jogo à coleção
+**Prioridade:** [X] Essencial.  [ ] Importante.  [ ] Desejável.
+
+O sistema deve permitir que um usuário adicione um jogo à sua coleção. Isto pode ser feito por meio de uma busca via API do [IGDB](https://api-docs.igdb.com/).
+
+> Entradas e Pré-Condições: O ator logado deverá preencher os seguintes campos obrigatórios: título do jogo e plataforma. Os campos opcionais podem ser preenchidos: um checkbox caso o jogo seja físico, a data de compra, o valor de compra e um marcador para adicionar a uma lista específica do usuário.
+
+> Saídas e Pós-Condições: O jogo será adicionado à coleção e à lista de jogos.
+
+### 2.1.4. [RF04] Visualizar jogo da coleção
+**Prioridade:** [X] Essencial.  [ ] Importante.  [ ] Desejável.
+
+O sistema deve permitir que um usuário visualize os detalhes de um jogo da sua coleção. Serão vistos os dados cadastrados e os dados específicos do jogo disponíveis on-line. Isto pode ser feito por meio de uma busca via API do [IGDB](https://api-docs.igdb.com/).
+
+> Entradas e Pré-Condições: O ator logado poderá ver os detalhes de um jogo adicionado à coleção ao selecioná-lo na lista.
+
+> Saídas e Pós-Condições: O ator será redirecionado à página de detalhes do jogo.
+
+### 2.1.5. [RF05] Alterar jogo da coleção
+**Prioridade:** [X] Essencial.  [ ] Importante.  [ ] Desejável.
+
+O sistema deve permitir que um usuário altere os dados de um jogo à sua coleção.
+
+> Entradas e Pré-Condições: O ator logado deverá preencher os seguintes campos opcionais: a data de compra, o valor de compra e um marcador para adicionar a uma lista específica do usuário.
+
+> Saídas e Pós-Condições: O jogo será atualizado na coleção e na lista de jogos.
+
+### 2.1.6. [RF06] Excluir jogo da coleção
+**Prioridade:** [X] Essencial.  [ ] Importante.  [ ] Desejável.
+
+O sistema deve permitir que um usuário remova um jogo da sua coleção.
+
+> Entradas e Pré-Condições: O ator logado deverá confirmar a remoção do jogo.
+
+> Saídas e Pós-Condições: O jogo será removido da coleção e da lista de jogos.
 
 ## 2.2. Requisitos de interface
 Definir como o software interage com as pessoas, com o hardware do sistema, com outros sistemas e
