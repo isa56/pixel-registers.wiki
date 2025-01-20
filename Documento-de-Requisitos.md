@@ -21,17 +21,20 @@ Este documento especifica os requisitos do “Pixel Registers”, fornecendo aos
 ### 1.3.1. Identificação dos requisitos
 Por convenção, a referência a requisitos é feita através do nome da subseção
 onde eles estão descritos seguidos do identificador do requisito, de acordo com a
-especificação a seguir: [nome da subseção. identificador do requisito]. Por exemplo, o requisito funcional de criação de um novo usuário seria: [Incluir Usuário.RF01]. Já de um requisito não-funcional, como funcionar em navegadores web modernos, seria: [Uso em navegadores modernos.RNF01].
+especificação a seguir: _[nome da subseção. identificador do requisito]_. Por exemplo, o requisito funcional de criação de um novo usuário seria: _[Incluir Usuário.RF01]_. Já de um requisito não-funcional, como funcionar em navegadores web modernos, seria: _[Uso em navegadores modernos.RNF01]_.
 
-Os requisitos devem ser identificados com um identificador único. A numeração inicia com o identificador [RF01] ou [RNF01] e prossegue sendo incrementada à medida que forem surgindo novos requisitos.
+Os requisitos devem ser identificados com um identificador único. A numeração inicia com o identificador _[RF01]_ ou _[RNF01]_ e prossegue sendo incrementada à medida que forem surgindo novos requisitos.
 
 ### 1.3.2. Propriedades dos requisitos
-
 Para estabelecer a prioridade dos requisitos, usamos as denominações "essencial", "importante" e "desejável".
 
 - **Essencial** é o requisito sem o qual o sistema não entra em funcionamento.
 - **Importante** é o requisito sem o qual o sistema entra em funcionamento, mas de forma não satisfatória.
 - **Desejável** é o requisito sem o qual o sistema pode funcionar de forma satisfatória sem ele.
+
+### 1.3.3. Atores
+Pessoa que utilizará o sistema. Só temos um:
+- **Usuário**: pessoa logada no sistema, que pode controlar sua coleção de jogos.
 
 ## 1.4. Referências
 Esta sub-seção deve:
@@ -46,8 +49,16 @@ Esta sub-seção deve
 
 # 2. Descrição Geral
 ## 2.1. Requisitos funcionais
-Descrever as funcionalidades do software – produzir uma lista de todos os requisitos funcionais e
-classificá-los como obrigatórios, desejáveis ou opcionais.
+
+### 2.1.1. [RF01] Incluir usuário
+**Prioridade:** [ ] Essencial.  [X] Importante.  [ ] Desejável
+O sistema deve permitir incluir um novo usuário, armazenando suas informações de nome de usuário, e-mail e senha de forma segura.
+
+### 2.1.2. [RF02] Autenticação de usuário
+**Prioridade:** [ ] Essencial.  [X] Importante.  [ ] Desejável
+O sistema deve permitir que um usuário autentique sua conta e tenha acesso à sua coleção de jogos.
+
+### 2.1.3. [RF03] 
 
 ## 2.2. Requisitos de interface
 Definir como o software interage com as pessoas, com o hardware do sistema, com outros sistemas e
