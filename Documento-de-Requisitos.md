@@ -19,9 +19,19 @@ Este documento especifica os requisitos do “Pixel Registers”, fornecendo aos
 ## 1.3. Definições, acrônimos e abreviações
 
 ### 1.3.1. Identificação dos requisitos
+Por convenção, a referência a requisitos é feita através do nome da subseção
+onde eles estão descritos seguidos do identificador do requisito, de acordo com a
+especificação a seguir: [nome da subseção. identificador do requisito]. Por exemplo, o requisito funcional de criação de um novo usuário seria: [Incluir Usuário.RF01]. Já de um requisito não-funcional, como funcionar em navegadores web modernos, seria: [Uso em navegadores modernos.RNF01].
 
+Os requisitos devem ser identificados com um identificador único. A numeração inicia com o identificador [RF01] ou [RNF01] e prossegue sendo incrementada à medida que forem surgindo novos requisitos.
 
 ### 1.3.2. Propriedades dos requisitos
+
+Para estabelecer a prioridade dos requisitos, usamos as denominações "essencial", "importante" e "desejável".
+
+- **Essencial** é o requisito sem o qual o sistema não entra em funcionamento.
+- **Importante** é o requisito sem o qual o sistema entra em funcionamento, mas de forma não satisfatória.
+- **Desejável** é o requisito sem o qual o sistema pode funcionar de forma satisfatória sem ele.
 
 ## 1.4. Referências
 Esta sub-seção deve:
