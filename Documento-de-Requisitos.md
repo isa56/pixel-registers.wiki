@@ -42,10 +42,6 @@ Esta sub-seção deve:
 * Identificar cada documento adequadamente com título, autores, data, editor etc.
 * Especificar as fontes de onde as referências foram obtidas
 
-## 1.5. Visão geral
-Esta sub-seção deve
-* Descrever resumidamente o conteúdo do restante da especificação
-* Explicar como a especificação está organizada
 
 # 2. Descrição Geral
 ## 2.1. Requisitos funcionais
